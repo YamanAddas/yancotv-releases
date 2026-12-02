@@ -1,7 +1,7 @@
 {
-    "versionCode": 42,
-    "versionName": "1.7.0-beta9",
+    "versionCode": 43,
+    "versionName": "1.7.0-beta10",
     "downloadUrl": "https://github.com/YamanAddas/yancotv-releases/releases/latest/download/yancotv.apk",
-    "releaseNotes": "YancoTV 1.7.0-beta9 - Move through a catch-up replay. Show subtitles earlier or later. A soft glow from the picture around the video. Search understands a sentence like action films from the 90s. Pick a channel logo from your photos. Downloads for films and series. Open a playlist file from another app. Settings and pages redesigned. Many fixes.",
-    "sha256": "411dc35a1fa9a1e84ac8d130e83e13a09f2a19c3f03e994833de5cb005bedbf6"
+    "releaseNotes": "YancoTV 1.7.0-beta10 - Settings on TVs and tablets opens on cards, one per group (turn off in Language & layout). Pressing Done on the TV keyboard keeps you on the box you typed in. Plus everything in beta9.",
+    "sha256": "b8d11abe2e7f6f006c36a2aa833d2ac41ebe159ed4ac54b1417b29e635de761a"
 }
