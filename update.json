@@ -1,7 +1,7 @@
 {
-    "versionCode": 43,
-    "versionName": "1.7.0-beta10",
+    "versionCode": 44,
+    "versionName": "1.7.0-beta11",
     "downloadUrl": "https://github.com/YamanAddas/yancotv-releases/releases/latest/download/yancotv.apk",
-    "releaseNotes": "YancoTV 1.7.0-beta10 - Settings on TVs and tablets opens on cards, one per group (turn off in Language & layout). Pressing Done on the TV keyboard keeps you on the box you typed in. Plus everything in beta9.",
-    "sha256": "b8d11abe2e7f6f006c36a2aa833d2ac41ebe159ed4ac54b1417b29e635de761a"
+    "releaseNotes": "YancoTV 1.7.0-beta11 - A new Settings: six cards, every page rebuilt, and Updates on its own page. Search is much faster. Adult content stays inside its own category and never shows on Home, in search or on the TV home screen. Recording and downloads are no longer offered on TVs. Updated privacy policy (you will be asked once to agree).",
+    "sha256": "1a3d8051d006514050487d490e67200e85373afacfa67eee336478781cc375e6"
 }
