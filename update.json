@@ -1,7 +1,7 @@
 {
-    "versionCode": 44,
-    "versionName": "1.7.0-beta11",
+    "versionCode": 45,
+    "versionName": "1.7.0-beta12",
     "downloadUrl": "https://github.com/YamanAddas/yancotv-releases/releases/latest/download/yancotv.apk",
-    "releaseNotes": "YancoTV 1.7.0-beta11 - A new Settings: six cards, every page rebuilt, and Updates on its own page. Search is much faster. Adult content stays inside its own category and never shows on Home, in search or on the TV home screen. Recording and downloads are no longer offered on TVs. Updated privacy policy (you will be asked once to agree).",
-    "sha256": "1a3d8051d006514050487d490e67200e85373afacfa67eee336478781cc375e6"
+    "releaseNotes": "YancoTV 1.7.0-beta12 - On a TV, BACK on Home asks before closing. Reset my list in Settings > Privacy. A new TV guide that shows the past hour. Parental controls always ask for the PIN. Casting tells you when a Chromecast does not connect. A short What's new card once after this update.",
+    "sha256": "8b3d72dd7afda19cfab4546d0eb74bae40bef3516d98404fdbee7ea17c225d63"
 }
