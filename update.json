@@ -1,7 +1,7 @@
 {
-    "versionCode": 45,
-    "versionName": "1.7.0-beta12",
+    "versionCode": 46,
+    "versionName": "1.7.0-beta13",
     "downloadUrl": "https://github.com/YamanAddas/yancotv-releases/releases/latest/download/yancotv.apk",
-    "releaseNotes": "YancoTV 1.7.0-beta12 - On a TV, BACK on Home asks before closing. Reset my list in Settings > Privacy. A new TV guide that shows the past hour. Parental controls always ask for the PIN. Casting tells you when a Chromecast does not connect. A short What's new card once after this update.",
-    "sha256": "8b3d72dd7afda19cfab4546d0eb74bae40bef3516d98404fdbee7ea17c225d63"
+    "releaseNotes": "Adult content follows your provider's categories again: only a category the provider names as adult is hidden, and nothing is moved out of its own category because of its title. The Adult entry is at the end of the list and opens without a PIN when hiding is off; the PIN is optional.",
+    "sha256": "35586415c26b65640be5909ada7bcf4e036eac1383df234b05b698a4b7b718b6"
 }
