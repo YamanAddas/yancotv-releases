@@ -19,7 +19,7 @@ All release APKs are also available on the
 |---|---|
 | `index.html` | Download landing page (served by GitHub Pages) |
 | `update.json` | Auto-update feed read by the app on launch |
-| `LICENSE` | MIT |
+| `LICENSE` | All rights reserved |
 | `README.md` | This file |
 
 The application source code is maintained privately. Only the public release
@@ -44,7 +44,7 @@ come from us.
 
 ## License
 
-[MIT](LICENSE) &copy; 2026 Yaman Addas
+&copy; 2026 Yaman Addas, doing business as Yanco Apps. All rights reserved. See [LICENSE](LICENSE) and the [Terms of Use](https://yancoapps.com/yancotv/android/terms/).
 
 ## Contact
 
