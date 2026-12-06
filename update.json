@@ -1,7 +1,7 @@
 {
-    "versionCode": 46,
-    "versionName": "1.7.0-beta13",
+    "versionCode": 47,
+    "versionName": "1.7.0-beta14",
     "downloadUrl": "https://github.com/YamanAddas/yancotv-releases/releases/latest/download/yancotv.apk",
-    "releaseNotes": "Adult content follows your provider's categories again: only a category the provider names as adult is hidden, and nothing is moved out of its own category because of its title. The Adult entry is at the end of the list and opens without a PIN when hiding is off; the PIN is optional.",
-    "sha256": "35586415c26b65640be5909ada7bcf4e036eac1383df234b05b698a4b7b718b6"
+    "releaseNotes": "1.7.0-beta14: fixes and clean-up. The terms of use are updated (please accept them once). The library's search keys are prepared once and not redone after a first sync. Adult content still follows your provider's categories, with the Adult entry at the end of the list.",
+    "sha256": "d3263a0c19d5014412d81be8965ceb50ff098dc62fad92fa038c7b0db69da5cc"
 }
