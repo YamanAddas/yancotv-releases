@@ -136,7 +136,7 @@
     "foot.privacy": "Privacy policy",
     "foot.terms": "Terms of use",
     "foot.releases": "All releases",
-    "foot.licence": "MIT licence",
+    "foot.licence": "All rights reserved",
     "foot.disclaimer": "YancoTV is a media player. It supplies no channels, subscriptions or media of any kind, and is not affiliated with any content provider. You are responsible for the sources you add and for having the right to watch them where you live."
   },
 
@@ -260,7 +260,7 @@
     "foot.privacy": "سياسة الخصوصية",
     "foot.terms": "شروط الاستخدام",
     "foot.releases": "كل الإصدارات",
-    "foot.licence": "رخصة MIT",
+    "foot.licence": "جميع الحقوق محفوظة",
     "foot.disclaimer": "‏YancoTV مشغّل وسائط. لا يوفّر أي قنوات أو اشتراكات أو مواد من أي نوع، ولا تربطه صلة بأي مزوّد محتوى. وأنت المسؤول عن المصادر التي تضيفها وعن امتلاك حق مشاهدتها في بلدك."
   },
 
@@ -384,7 +384,7 @@
     "foot.privacy": "Política de privacidad",
     "foot.terms": "Términos de uso",
     "foot.releases": "Todas las versiones",
-    "foot.licence": "Licencia MIT",
+    "foot.licence": "Todos los derechos reservados",
     "foot.disclaimer": "YancoTV es un reproductor multimedia. No proporciona canales, suscripciones ni contenido de ningún tipo, y no está afiliado a ningún proveedor de contenido. Eres responsable de las fuentes que añadas y de tener derecho a verlas donde vives."
   },
 
@@ -508,7 +508,7 @@
     "foot.privacy": "Politique de confidentialité",
     "foot.terms": "Conditions d'utilisation",
     "foot.releases": "Toutes les versions",
-    "foot.licence": "Licence MIT",
+    "foot.licence": "Tous droits réservés",
     "foot.disclaimer": "YancoTV est un lecteur multimédia. Il ne fournit ni chaînes, ni abonnements, ni contenu d'aucune sorte, et n'est affilié à aucun fournisseur de contenu. Vous êtes responsable des sources que vous ajoutez et du droit de les regarder là où vous vivez."
   }
   };
